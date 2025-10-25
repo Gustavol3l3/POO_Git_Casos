@@ -45,7 +45,7 @@ Incluye un menú interactivo con opciones para consultar saldo, depositar o reti
 ---
 
 ##  Autores
-**Gustavo, Julio, Kleider**  
+**Gustavo, Julio, Kleider, Angela, Angel**  
 Universidad Privada del Norte – Ingeniería de Sistemas  
  Año: 2025
 
